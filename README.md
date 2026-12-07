@@ -3,7 +3,7 @@
 产品 → 全栈开发 → FDE 💻  
 八年创业经历｜深耕 ToB、ToG 与高校 AI 落地项目｜持续开源实战派 AI Agent 工具链与 Skills
 
-- **X (Twitter)**: [@MaosenXuan44902](https://x.com/MaosenXuan44902)
+- **X (Twitter)**: [@ZIXINGDESIXU](https://x.com/ZIXINGDESIXU)
 - **微信公众号**: 子星的思绪
 
 ---
